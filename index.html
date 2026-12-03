@@ -2420,10 +2420,8 @@ function renderOrder() {
   el.innerHTML = `
     <p class="kicker">${qno(c.no)}${c.order.box ? ' · Bungkus' : ''} · ${waiting} waiting</p>
     <h2>${c.name}</h2>
-    <p class="quote">“${c.say}”</p>
-    <div class="ticket-meta"><span>${money(c.price)}</span><span id="ticketTime"></span></div>
+    <div class="ticket-meta" style="margin-top:8px"><span>${money(c.price)}</span><span id="ticketTime"></span></div>
     <div class="track"><i id="ticketBar"></i></div>
-    <figure class="preview" style="margin-left:0;margin-right:0">${platePreview(c.order, g.plate)}<figcaption>Faded items are still to add</figcaption></figure>
     <p class="note" style="margin:16px 0 0">Tap each ingredient in the stall to add it</p>
     <ol class="steps" style="margin-top:8px">
       ${steps.map((s, i) => {
@@ -2434,6 +2432,7 @@ function renderOrder() {
           <span class="st">${s.label}</span></div></li>`;
       }).join('')}
     </ol>
+    <p class="quote" style="margin:12px 0 0">“${c.say}”</p>
     <div class="actions-col">
       <button class="primary" id="serveBtn" ${complexity(g.plate) ? '' : 'disabled'}>Serve ${c.name} <kbd>Enter</kbd></button>
       <button class="secondary" id="binBtn">${ICON.trash}${bad ? 'Bin the plate and start again' : 'Bin plate'} <kbd>X</kbd></button>
