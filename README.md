@@ -1,8 +1,14 @@
-Chiken rice simulator, a game that lets you to have a try to become a chicken rice stall hawker! try to play the game: https://chickenricesimulator.vercel.app/
+Chicken Rice Simulator is a game that lets you become a chicken rice stall hawker!
 
-How to play:
-1. Press continue/ load to a saved slot
-2. Check customers' order
-3. Click on the ingredients based on customers' preference
-4. Press enter to serve the customer
-5. Enjoy the game, remember the coins can be used to upgrade your chicken rice stall!
+Try playing the game here -> https://chickenricesimulator.vercel.app/
+
+**How to Play:**
+1. Press **Continue / Load** to load a saved game.
+2. Check the customer's order.
+3. Click on the ingredients according to the customer's preferences.
+4. Press **Enter** to serve the customer.
+5. Enjoy the game! Remember, you can use the coins you earn to upgrade your chicken rice stall!
+
+Have fun playing!
+
+🐔🐔🐔
